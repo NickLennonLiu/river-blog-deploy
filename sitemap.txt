@@ -32,3 +32,4 @@ https://blog.river9.top/tags/Hexo/
 https://blog.river9.top/tags/%E5%8E%9F%E7%A5%9EMMD/
 https://blog.river9.top/categories/Art/
 https://blog.river9.top/categories/Notes/
+https://blog.river9.top/privacy/
